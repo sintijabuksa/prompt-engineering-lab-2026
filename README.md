@@ -1,4 +1,4 @@
-# Prompt Engineering Demo Lab
+# Prompt Engineering Lab
 
 A practical, beginner-friendly lab for designing, testing, and improving prompts in Google Colab.
 
