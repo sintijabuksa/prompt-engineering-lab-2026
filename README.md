@@ -28,7 +28,7 @@ By the end of the lab, participants can:
 ### Quick launch (recommended)
 Click a badge below to launch the notebook directly in Google Colab:
 
-- **Student Workspace:** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sintijabuksa/prompt-engineering-lab-2026/blob/main/prompt_iterations_lab.ipynb)
+- **Student Workspace:** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sintijabuksa/prompt-engineering-lab-2026/blob/main/prompt_engineering_lab_students.ipynb)
 
 
 1. Make a copy if you want to keep your changes.
