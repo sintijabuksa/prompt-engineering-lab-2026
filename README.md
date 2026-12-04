@@ -22,7 +22,6 @@ By the end of the lab, participants can:
 ### Choose the notebook
 
 - `prompt_engineering_lab_students.ipynb` — participant/live lab in Google Colab. Uses `google/gemini-3.5-flash-lite` and automatically switches to captured outputs if the model is unavailable.
-- `prompt_engineering_lab_students_mock.ipynb` — facilitator/offline/reference version for VS Code + Jupyter, local Jupyter, or Colab. Always uses captured outputs and makes no live model calls.
 - `prompt_engineering_lab_solutions.ipynb` — completed live-lab prompts and reference answers for recovery or post-session study.
 
 ### Quick launch (recommended)
@@ -49,13 +48,11 @@ If Gemini is unavailable, the notebook automatically uses captured fallback outp
 Clone or download the repository, then:
 
 - **Live:** upload `prompt_engineering_lab_students.ipynb` to Google Colab.
-- **Mock/offline:** open `prompt_engineering_lab_students_mock.ipynb` in VS Code + Jupyter, local Jupyter, or Colab.
 
 ## Repository files
 
 ```text
 prompt_engineering_lab_students.ipynb        # Live participant lab
-prompt_engineering_lab_students_mock.ipynb   # Deterministic mock/reference lab
 prompt_engineering_lab_solutions.ipynb       # Completed answers
 FACILITATOR_GUIDE.md                         # Detailed facilitator guidance
 README.md                                    # Setup and overview
